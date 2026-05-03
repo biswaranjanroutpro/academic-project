@@ -24,4 +24,4 @@ Password: Test@123
 
 Login Details for Student / Candidate
 Username : abctest@gmail.com
-Password: Test@123
+Password: Test@1234
